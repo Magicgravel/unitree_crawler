@@ -1,0 +1,6 @@
+github_url: https://github.com/unitreerobotics/
+doc_center_zh: https://support.unitree.com/main/zh/
+# doc_center_en: https://support.unitree.com/main/en/
+help_center_zh: https://serviceconsole.unitree.com/#/
+help_center_en: https://global-serviceconsole.unitree.com/#/
+output_dir: ./output

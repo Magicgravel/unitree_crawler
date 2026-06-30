@@ -1,0 +1,125 @@
+分类:
+  常用术语: VMwave连接机器人、拓展坞系统恢复、G1的PC2恢复系统、在APP查看点云数据状态、Go2拓展坞联网方法、购买USB无线网卡推荐、行业级SLAM、video_hub_pc4占用RGB相机、APP警报截图、L1/L2雷达外参、G1的PC2配置Wi-Fi、TtsMaker接口断句、电机过热、灵巧手打腿、设备帐号解绑、特种动作密钥、PP上看不到G1相机图像、ros2无法获取机器人的话题、遥控器绑定设备、拓展坞无线连接方式、为什么WIFI连接无法使用SDK、SLAM启动后没有雷达或IMU数据、B2开放PC2权限、如何使用keyDemo、Go2语音无法使用、G1越障模式使用、B2自己开发SLAM、SLAM导航接口与回充接口结合使用方法、为什么初始化定位失败、unitree_sdk2中G1各例程代码的说明、连接G1的PC2教程、同步时间方法
+  基础知识:
+    OpenCV:
+      OpenCV安装教程: https://serviceconsole.unitree.com/#/help/03010201
+    网络通信:
+      连接网络后仍无法上网的解决方法: https://serviceconsole.unitree.com/#/help/03010302
+      配置连接WiFi一直要输入密码: https://serviceconsole.unitree.com/#/help/03010306
+      无法修改无线网卡为静态IP地址: https://serviceconsole.unitree.com/#/help/03010307
+    RealSense:
+      RealSenseSDK安装教程: https://serviceconsole.unitree.com/#/help/03010401
+    虚拟机:
+  开源项目:
+    unitree_mujoco:
+      unitree_mujoco项目README: https://github.com/unitreerobotics/unitree_mujoco/blob/main/readme_zh.md
+      unitree_mujoco中如何替换模型: https://serviceconsole.unitree.com/#/help/03020101
+    unitree_rl_gym:
+      unitree_rl_gym项目README: https://github.com/unitreerobotics/unitree_rl_gym/blob/main/README_zh.md
+    unitree_rl_lab:
+      unitree_rl_lab项目README: https://github.com/unitreerobotics/unitree_rl_lab
+      在G1机器人的PC2上部署unitree_rl_lab项目: https://serviceconsole.unitree.com/#/help/03020301
+    xr_teleoperate:
+      xr_teleoperate项目README: https://github.com/unitreerobotics/xr_teleoperate/blob/main/README_zh-CN.md
+      teleimager项目README: https://github.com/silencht/teleimager/blob/main/README_zh-CN.md
+  客户需求:
+    unitree_sdk2添加自定义消息类型: https://serviceconsole.unitree.com/#/help/030301
+  unitree_sdk2:
+    用户pc开发环境需要什么系统: https://serviceconsole.unitree.com/#/help/030408
+    运行程序报错3104: https://serviceconsole.unitree.com/#/help/030401
+    运行程序报错3102: https://serviceconsole.unitree.com/#/help/030402
+    运行程序报错3203: https://serviceconsole.unitree.com/#/help/030403
+    运行程序报错libddsc.so.0 file too short: https://serviceconsole.unitree.com/#/help/030404
+    运行程序报错undefined symbol ddsi_sertype_v0: https://serviceconsole.unitree.com/#/help/030405
+    运行程序报错core dumped（核心转存）: https://serviceconsole.unitree.com/#/help/030406
+  unitree_ros2:
+    为什么topic list里只有两行: https://serviceconsole.unitree.com/#/help/030501 | 没有机器人发布的话题
+  unitree_slam:
+    G1:
+      如何获取SLAM点云地图: https://serviceconsole.unitree.com/#/help/03060701
+      如何进行建图和导航: https://serviceconsole.unitree.com/#/help/03060702
+      Python版SLAM导航服务接口: https://serviceconsole.unitree.com/#/help/03060703
+    Go2:
+      如何获取点云地图: https://serviceconsole.unitree.com/#/help/03060501
+      如何使用XT-16雷达上位机查看点云: https://serviceconsole.unitree.com/#/help/03060503
+      如何使用Mid360雷达上位机查看点云: https://serviceconsole.unitree.com/#/help/03060504
+      如何进行建图和导航: https://serviceconsole.unitree.com/#/help/03060505
+      雷达ysn检查不通过: https://serviceconsole.unitree.com/#/help/03060506
+  开发资料:
+    G1:
+      产品介绍:
+        关于G1: https://support.unitree.com/home/zh/G1_developer/about_G1 | Dex3-1灵巧手配件介绍、G1电气接口、机载计算机PC2(JetsonOrinNx)介绍、关节电机、机器人规格
+        常见问题: https://support.unitree.com/home/zh/G1_developer/FAQ | PC2(JetsonOrinNx)配置WIFI方法、APP连接机器人出现网络WiFi配置失败、关节超限位错误、PC2系统恢复方法、PC2磁盘扩容方法、PC2的wifi驱动安装、APP中无法显示机器人相机图像问题、GPIO使用说明
+      操作指南:
+        遥控说明: https://support.unitree.com/home/zh/G1_developer/remote_control | 机器人模式概念说明、头部LED指示灯颜色说明、模式切换说明、遥控器按键说明
+        腰部固定件使用说明: https://support.unitree.com/home/zh/G1_developer/waist_fastener
+        语音助手使用说明: https://support.unitree.com/home/zh/G1_developer/voice_assistant_instructions | 切换语音模式 等
+        获取SDK: https://support.unitree.com/home/zh/G1_developer/get_sdk | SDK下载地址、step简化模型下载地址、urdf模型下载地址
+        SDK快速开发: https://support.unitree.com/home/zh/G1_developer/quick_development | 环境依赖、安装与编译、连接机器人方法
+      底层运动开发:
+        底层运动参考例程: https://support.unitree.com/home/zh/G1_developer/basic_motion_routine | G1机器人踝关节控制模式(PR和AB)、底层控制的例程函数
+        关节电机顺序: https://support.unitree.com/home/zh/G1_developer/joint_motor_sequence | Dex3-1灵巧手关节电机顺序、G1全身关节电机顺序
+        遥控器数据结构: https://support.unitree.com/home/zh/G1_developer/remote_control_data
+        Dex3-1 灵巧手开发: https://support.unitree.com/home/zh/G1_developer/dexterous_hand
+        因时FTP灵巧手开发: https://support.unitree.com/home/zh/G1_developer/inspire_ftp_dexterity_hand
+        因时DFX灵巧手开发: https://support.unitree.com/home/zh/G1_developer/inspire_dfx_dexterous_hand
+        强脑灵巧手: https://support.unitree.com/home/zh/G1_developer/brainco_hand
+      软件服务接口:
+        DDS通信接口: https://support.unitree.com/home/zh/G1_developer/dds_services_interface
+        服务状态接口: https://support.unitree.com/home/zh/G1_developer/robot_state_client_interface | RobotStateClient类、查询服务启停状态、设置服务启停状态
+        底层服务接口: https://support.unitree.com/home/zh/G1_developer/basic_services_interface | Dex3-1控制、Dex3-1状态、IMU状态、底层控制、底层状态、电机控制、电机状态、触觉状态
+        高层运动服务接口: https://support.unitree.com/home/zh/G1_developer/sport_services_interface | LocoClient类、RPC接口、高层控制函数介绍
+        里程计服务接口: https://support.unitree.com/home/zh/G1_developer/odometer_service_interface
+        音频灯光服务接口: https://support.unitree.com/home/zh/G1_developer/VuiClient_Service | AudioClient类、音频和LED灯光功能函数介绍、获取ASR数据、获取播放状态、麦克风音频数据获取例程代码
+        LiDAR服务接口: https://support.unitree.com/home/zh/G1_developer/lidar_services_interface | 雷达外参、点云数据获取例程代码
+        SLAM导航服务接口: https://support.unitree.com/home/zh/G1_developer/slam_navigation_services_interface | 适用场景、服务数据说明、话题数据说明、例程下载和说明
+        运控切换接口: https://support.unitree.com/home/zh/G1_developer/motion_witcher_service_interface | MotionSwitcherClient类、函数介绍
+      高层控制开发:
+        RPC例程: https://support.unitree.com/home/zh/G1_developer/rpc_routine | g1_loco_client_example例程说明
+        手臂控制例程: https://support.unitree.com/home/zh/G1_developer/arm_control_routine | g1_arm_sdk_dds_example例程说明
+        手臂动作服务接口: https://support.unitree.com/home/zh/G1_developer/arm_action_interface | ArmAction类、手臂动作控制函数介绍
+      更多例程:
+        ROS2通信例程: https://support.unitree.com/home/zh/G1_developer/ros2_communication_routine | unitree_ros2编译与使用
+        DDS通信例程: https://support.unitree.com/home/zh/G1_developer/dds_communication_routine | 消息发布与订阅例程
+        激光雷达例程: https://support.unitree.com/home/zh/G1_developer/lidar_Instructions | G1机器人雷达介绍与官方资料获取、雷达数据获取、噪点处理
+        深度相机例程: https://support.unitree.com/home/zh/G1_developer/depth_camera_instruction | G1机器人深度相机介绍与官方资料获取、相机数据获取
+    Go2:
+      产品介绍:
+        关于Go2: https://support.unitree.com/home/zh/developer/about_Go2 | Go2机器狗介绍、机器狗规格
+      操作指南:
+        遥控器贴纸: https://support.unitree.com/home/zh/developer/remote_controller | 遥控器按键贴纸下载
+        获取SDK: https://support.unitree.com/home/zh/developer/Obtain%20SDK | SDK下载地址、step简化模型下载地址、urdf模型下载地址
+        快速开始: https://support.unitree.com/home/zh/Go2_developer/quick_development | SDK环境依赖、安装与编译、连接机器人方法
+        APP连接绑定: https://support.unitree.com/home/zh/developer/App_binding
+        附加设备: https://support.unitree.com/home/zh/developer/Payload | Go2拓展坞电气接口说明、导轨尺寸、安装拓展坞、安装 D435i 深度相机、安装雷达、安装 D1 机械臂、充电桩、充电板-L1回充指南
+        Go2拓展坞配置: https://support.unitree.com/home/zh/developer/module_update | Jetson模组规格对比、连接显示屏、模块更新、拓展坞模块更新包下载、拓展坞Type-C无法供电修复方法、USB-A口被识别为USB2.0问题解决方法、拓展坞系统备份与恢复、宇树出厂镜像下载
+        带屏遥控器配套说明: https://support.unitree.com/home/zh/developer/SrceenRC | 操控方式、配套外设、故障排查
+      底层运动开发:
+        底层运动参考例程: https://support.unitree.com/home/zh/Go2_developer/basic_motion_routine | Go2机器人踝关节控制模式(PR和AB)、底层控制的例程函数
+        关节电机顺序: https://support.unitree.com/home/zh/Go2_developer/joint_motor_sequence | Go2全身关节电机顺序
+        遥控器数据结构: https://support.unitree.com/home/zh/Go2_developer/remote_control_data
+      软件服务接口:
+        运控服务接口V2.0: https://support.unitree.com/home/zh/developer/Motion_Services_Interface_V2.0 | SportClient类、高层控制接口、高层状态接口sportmodestate
+        DDS通信接口: https://support.unitree.com/home/zh/developer/DDS_services
+        避障服务接口: https://support.unitree.com/home/zh/developer/ObstaclesAvoidClient | ObstaclesAvoidClient类、避障接口函数介绍
+        音量灯光服务接口: https://support.unitree.com/home/zh/developer/VuiClient | VuiClient类、灯光亮度和音量大小控制函数介绍
+        设备服务状态接口: https://support.unitree.com/home/zh/developer/RobotStateClient | RobotStateClient类、查询服务启停状态、设置服务启停状态
+        运控切换服务接口: https://support.unitree.com/home/zh/developer/Motion%20Switcher%20Service%20Interface | MotionSwitcherClient类
+        底层服务接口: https://support.unitree.com/home/zh/developer/Basic_services | 底层控制指令lowcmd、电机电池控制、电机IMU电池足端风扇状态等状态获取
+        LiDAR服务接口: https://support.unitree.com/home/zh/developer/LiDAR_service | 获取L1/L2激光雷达点云、获取高度地图、获取简单障碍物距离、打开或关闭雷达
+        多媒体服务接口: https://support.unitree.com/home/zh/developer/Multimedia_Services | JPEG拍照服务接口VideoClient类、h264图传服务接口
+        UWB服务接口: https://support.unitree.com/home/zh/developer/UWB_service
+        故障服务接口: https://support.unitree.com/home/zh/developer/Fault_service | errorlist话题订阅获取故障列表
+        SLAM导航服务接口: https://support.unitree.com/home/zh/developer/SLAM%20and%20Navigation_service | 适用场景、服务数据说明、话题数据说明、例程下载和说明
+        二维码回充服务: https://support.unitree.com/home/zh/developer/Aruco_Recharge | 定位二维码打印及安装说明、回充限制条件、回充服务运行和接口调用和状态反馈说明
+        视觉里程计服务接口: https://support.unitree.com/home/zh/developer/Odometer_service | 使用RealSense D435i实现视觉里程计功能，不是sportmodestate中的里程计
+        D1机械臂服务接口: https://support.unitree.com/home/zh/developer/D1Arm_services | 规格参数、接口协议、SDK及示例程序的获取与使用、机械臂URDF下载、IAP升级、D1-T配置及使用
+      参考例程:
+        DDS通信例程: https://support.unitree.com/home/zh/developer/DDS_communication | 消息发布与订阅例程unitree_sdk2/example/helloworld/publisher.cpp
+        高层运动控制: https://support.unitree.com/home/zh/developer/High_motion_control | go2_sport_client.cpp
+        底层运动控制_腿部摆动: https://support.unitree.com/home/zh/developer/Basic_motion_control | go2_low_level.cpp
+        底层运动控制_调试框架: https://support.unitree.com/home/zh/developer/LowLevel_Ctrl_Framework | example/state_machine
+        灯光控制例程: https://support.unitree.com/home/zh/developer/Light_control | go2_vui_client.cpp
+        获取遥控器状态: https://support.unitree.com/home/zh/developer/Get_remote_control_status | wirelesscontroller
+        读取电机异常例程: https://support.unitree.com/home/zh/developer/Read_motor_errors
+  其他: 前面的分类都不符合就选这个

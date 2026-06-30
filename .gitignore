@@ -1,0 +1,5 @@
+output
+venv
+.venv
+.vscode
+**/__pycache__
