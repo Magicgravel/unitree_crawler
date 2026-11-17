@@ -1,5 +1,5 @@
-output
-venv
-.venv
 .vscode
 **/__pycache__
+**/*.egg-info
+**/.cache
+output

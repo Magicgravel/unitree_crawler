@@ -23,5 +23,12 @@ def html_to_md(html_content: str) -> str:
         main_content = soup.find('article', class_='markdown-body entry-content container-lg')
 
     if main_content:
-        return markdownify.markdownify(str(main_content), heading_style="ATX")
+        return markdownify.markdownify(
+            str(main_content),
+            heading_style="ATX",
+            # 关闭 `*` / `_` 转义，避免标题里的标识符（如 unitree_sdk2_python）
+            # 被转成 unitree\_sdk2\_python，得到更接近原文的 Markdown。
+            escape_asterisks=False,
+            escape_underscores=False,
+        )
     return None

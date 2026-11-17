@@ -1,6 +1,33 @@
 github_url: https://github.com/unitreerobotics/
 doc_center_zh: https://support.unitree.com/main/zh/
-# doc_center_en: https://support.unitree.com/main/en/
+doc_center_en: https://support.unitree.com/main/en/
 help_center_zh: https://serviceconsole.unitree.com/#/
 help_center_en: https://global-serviceconsole.unitree.com/#/
 output_dir: ./output
+
+# 默认抓取的数据源：docs（文档中心）/ help（帮助中心）/ github
+sources: [docs, help, github]
+# 默认抓取语言；设为 [zh] 可只抓中文
+locales: [zh, en]
+
+# 并发下载数、单请求超时（秒）、失败重试次数
+workers: 8
+timeout: 30
+retries: 4
+
+# GitHub 未登录时 REST API 每小时只能请求 60 次。
+# 抓取全部仓库的完整文档树建议设置 token（也可以使用环境变量 GITHUB_TOKEN）：
+# github_token: ghp_xxxxxxxxxxxxxxxxxxxx
+# 是否包含 fork 仓库
+github_include_forks: false
+# raw.githubusercontent.com 无法直连时按顺序尝试的镜像前缀
+github_mirrors:
+  - https://ghproxy.net/
+# 是否遍历仓库文件树、抓取全部 Markdown。
+# false（默认）：完全不调用 GitHub API —— 仓库列表从组织页 HTML 读取，
+#                README 从仓库首页 HTML 提取，只抓最外层 README.md。
+# true：调用 GitHub API 遍历文件树，抓取仓库内全部 .md/.markdown，
+#       消耗较多 API 配额，建议配合 GITHUB_TOKEN 使用。
+github_traverse_tree: false
+# 只抓取指定仓库（留空或删掉表示全部）
+# github_repos: [unitree_sdk2_python, unitree_ros2]
